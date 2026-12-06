@@ -1,0 +1,39 @@
+{
+  "categories": [
+    {
+      "id": "tools",
+      "name": "Инструменты",
+      "description": "Системные утилиты и инструменты Android"
+    },
+    {
+      "id": "customization",
+      "name": "Персонализация",
+      "description": "Темы, лаунчеры и оформление"
+    },
+    {
+      "id": "media",
+      "name": "Мультимедиа",
+      "description": "Музыка, видео и изображения"
+    },
+    {
+      "id": "communication",
+      "name": "Общение",
+      "description": "Мессенджеры и коммуникации"
+    },
+    {
+      "id": "games",
+      "name": "Игры",
+      "description": "Игры для Android"
+    },
+    {
+      "id": "development",
+      "name": "Разработка",
+      "description": "Инструменты для разработчиков"
+    },
+    {
+      "id": "other",
+      "name": "Другое",
+      "description": "Прочие приложения"
+    }
+  ]
+}
