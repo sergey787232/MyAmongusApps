@@ -5,5 +5,19 @@
     "description": "Каталог приложений для Amongus Phone Manager",
     "updated_at": "2026-12-06"
   },
-  "apps": []
+  "apps": [
+    {
+      "id": "grandv-mobile",
+      "name": "GrandV Mobile",
+      "description": "Android-порт GrandV. Бета-версия 0.5.0-beta; проект использует Kotlin и Rust. APK пока не опубликован.",
+      "icon": null,
+      "category": "games",
+      "version": "0.5.0-beta",
+      "status": "coming_soon",
+      "github_repo": null,
+      "asset_pattern": "*.apk",
+      "architecture": [],
+      "sha256": null
+    }
+  ]
 }
